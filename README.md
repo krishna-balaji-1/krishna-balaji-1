@@ -1,13 +1,23 @@
-# Krishna Balaji Iyengar
-
-I study Mechanical Engineering at **IIT Guwahati**, with a minor in Robotics and Automation. I like figuring out how small changes in geometry affect the way a machine moves.
-
-At **IITG Racing**, I model how the wheels of our Formula Bharat EV tilt as the suspension moves. At **Cadence Sports**, I use finite element analysis to see how changes to a bicycle frame redistribute stress under load.
+# Hi, I’m Krishna 👋
+ 
+**Mechanical Engineering @ IIT Guwahati · Minor in Robotics and Automation**
+ 
+I like building things that move, and working out why they move the way they do. My work sits between vehicle dynamics, robotics, simulation and CAD automation. 
 
 [LinkedIn](https://www.linkedin.com/in/krishna-balaji-4029a5417/) · [All repositories](https://github.com/krishna-balaji-1?tab=repositories)
 
-## Selected projects
+---
+ 
+### Now
+- 🏎️ **IITG Racing:** suspension, steering and brakes for our Formula Bharat EV car
+- 🚲 **Cadence Sports:** structural analysis and design intern, running FEA on bicycle structures
+- 🤖 **Animatronic head:** making its motion look more natural
+ 
+---
 
+ 
+## Featured projects
+ 
 <table>
   <tr>
     <td width="38%" align="center"><a href="https://github.com/krishna-balaji-1/five-bar-parallel-manipulator"><img src="https://github.com/krishna-balaji-1/five-bar-parallel-manipulator/raw/main/docs/figures/five-bar.gif" alt="A five-bar robot tracing straight and arched paths" width="320"></a></td>
@@ -22,5 +32,24 @@ At **IITG Racing**, I model how the wheels of our Formula Bharat EV tilt as the 
     <td width="62%"><strong><a href="https://github.com/krishna-balaji-1/FlowForge">FlowForge</a></strong> · Python<br><br>I started FlowForge to see what happens when simple flows overlap. It grew into an interactive potential flow simulator where I can move an airfoil closer to the ground and watch the streamlines, pressure distribution and predicted lift change.</td>
   </tr>
 </table>
+ 
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [AutoDuct](https://github.com/krishna-balaji-1/AutoDuct) | Team project that routes cooling ducts around obstacles and exports watertight meshes | Python, B-splines |
+| [Humanoid Head Motion Control](https://github.com/krishna-balaji-1/humanoid-head-motion-control) | Seven-servo head comparing exponential smoothing with minimum-jerk motion | Arduino, C++, Python |
+| [Precision Drone Flight Control](https://github.com/krishna-balaji-1/precision-drone-flight-control) | PID tuning and autonomous precision landing in simulation | PX4, MAVSDK, Gazebo |
+| [2D LiDAR SLAM](https://github.com/krishna-balaji-1/MATLAB-LiDAR-SLAM) | Scan matching, loop closure and occupancy mapping | MATLAB |
+| [Two-Link Robot Arm FEA](https://github.com/krishna-balaji-1/2-Link-Robot-Arm-FEA) | Transient, impact, fatigue, thermal and vibration analyses | ANSYS Workbench |
+ 
+---
+ 
+## Toolbox
+ 
+**Design and simulation:** SolidWorks · Fusion 360 · ANSYS Mechanical · Gazebo
+ 
+**Robotics and electronics:** PX4 · MAVSDK · Arduino · ESP32 · KiCad · OpenCV
+ 
+**Code:** Python · MATLAB · C/C++
 
-**Tools I use** · MATLAB, Python, SolidWorks, ANSYS Mechanical, Arduino and PX4
+---
+
